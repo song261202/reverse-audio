@@ -1,0 +1,52 @@
+{
+  "title": "Reverse Audio Privacy",
+  "description": "Find out what stays in your browser, what usage is counted, and how to ask about your data.",
+  "h1": "Reverse Audio Privacy",
+  "heroText": "This notice covers what happens to a recording and what information the site receives when you use it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "audio",
+      "title": "Your audio stays local",
+      "body": "The browser processes your recording; we do not receive the file, its name, or the result. Temporary audio is released when you cancel, change files, or leave the page; any copy you save is yours to manage."
+    },
+    {
+      "id": "counts",
+      "title": "Usage counts",
+      "body": "Combined totals show how often people start a task, listen to a preview or request a download, without identifying individual visitors or including details about their recordings. The site does not use cookies or similar storage for features, preferences, analytics or ads."
+    },
+    {
+      "id": "requests",
+      "title": "Website requests",
+      "body": "Loading the site makes ordinary web requests, which the hosting service may log for security and troubleshooting. These requests are separate from the audio work described in [how reversal works](/about/)."
+    },
+    {
+      "id": "rights",
+      "title": "Privacy questions and requests",
+      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion and tell us which information your request concerns. Please do not include an audio file."
+    },
+    {
+      "id": "messages",
+      "title": "Messages you send",
+      "body": "The site keeps the information you enter in the contact form so the owner can read and respond to your message."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Reverse Audio Privacy",
+        "url": "https://site.example/privacy/",
+        "author": {
+          "@type": "Organization",
+          "name": "Reverse Audio"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Reverse Audio"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03T09:59:36.633Z",
+  "assets": {
+    "/images/clip-preparation.png": {
+      "path": "/images/clip-preparation.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#35190c",
+        "#652913",
+        "#482819",
+        "#7a4d39",
+        "#29130a"
+      ],
+      "contentDescription": "A person in headphones sits at an audio mixing console facing a computer displaying audio editing software, with studio speakers on either side.",
+      "subjectTags": [
+        "audio-studio",
+        "mixing-console",
+        "computer",
+        "audio-editing",
+        "headphones",
+        "speakers"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:59:36.633Z",
+      "sourceEtag": "213e6c33b1f13536021303ab94406f92"
+    },
+    "/images/door-hinge.png": {
+      "path": "/images/door-hinge.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#3b3b37",
+        "#565857",
+        "#6a6b68",
+        "#8c9397",
+        "#292927"
+      ],
+      "contentDescription": "Close-up of a weathered metal hinge mounted on a gray wooden door, with a bright snowy area visible to the left.",
+      "subjectTags": [
+        "door-hinge",
+        "weathered-wood",
+        "metal",
+        "door",
+        "close-up"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 91,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:59:36.633Z",
+      "sourceEtag": "5e1d9b41654f207af3d5cf9b3dbc8c95"
+    },
+    "/images/field-take.png": {
+      "path": "/images/field-take.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#6b8448",
+        "#323d45",
+        "#3a4548",
+        "#2f3b42",
+        "#313536"
+      ],
+      "contentDescription": "Portable audio recorder with connected cables rests on a black equipment bag outdoors, with grass in the background.",
+      "subjectTags": [
+        "audio-recorder",
+        "field-recording",
+        "cables",
+        "equipment-bag",
+        "outdoors"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:59:36.633Z",
+      "sourceEtag": "05a0e9eb7a526a2bc95a1cbc46d48c34"
+    },
+    "/images/listening-edit.png": {
+      "path": "/images/listening-edit.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#070709",
+        "#2a1a19",
+        "#434355",
+        "#28282c",
+        "#4e4447"
+      ],
+      "contentDescription": "A person wearing glasses looks downward with over-ear headphones resting around their neck in a dim indoor setting.",
+      "subjectTags": [
+        "person",
+        "headphones",
+        "listening",
+        "glasses",
+        "audio"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 77,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-03T09:59:36.633Z",
+      "sourceEtag": "fc527a655b0328b50f2eed6e335e8285"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-03T09:59:36.633Z"
+  }
+}

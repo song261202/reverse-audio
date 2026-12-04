@@ -1,0 +1,98 @@
+{
+  "title": "Reverse Audio Online for Free",
+  "description": "Reverse audio for free without uploading your file. Listen to the original and the reversed version, then take the result with you.",
+  "h1": "Reverse Audio",
+  "heroText": "Reverse audio for free without uploading your recording.",
+  "ctas": [
+    {
+      "label": "Reverse my audio",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "See how it works",
+      "href": "/about/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Your audio file",
+      "body": "Use an audio file you already have."
+    },
+    {
+      "id": "steps",
+      "title": "From file to playback",
+      "body": "Use the original as a reference before taking the effect into your project.",
+      "steps": [
+        {
+          "title": "Choose your recording",
+          "body": "If you only have a microphone and no file yet, make a recording on your device first and save it where you can find it."
+        },
+        {
+          "title": "Listen to both versions",
+          "body": "Play the original to check that you picked the right take. Listen to the reversed version to decide whether the effect fits your edit."
+        },
+        {
+          "title": "Download what you heard",
+          "body": "The download is the exact file used for reversed playback. Open the saved copy in a separate player to check that it plays outside this page."
+        }
+      ]
+    },
+    {
+      "id": "output-and-limits",
+      "title": "Output and file limits",
+      "body": "The result is a WAV file, a format described in the [Library of Congress format guide](https://www.loc.gov/preservation/digital/formats/fdd/fdd000001.shtml). The original file is left unchanged.",
+      "items": [
+        {
+          "title": "Stereo stays in place",
+          "body": "Time runs backward within each channel. A sound recorded only on the left is still on the left in the result, and the right channel stays on the right."
+        },
+        {
+          "title": "Decoding depends on the browser",
+          "body": "The browser must decode the whole recording, as explained in [MDN’s audio decoding guide](https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/decodeAudioData). A filename extension alone cannot tell you whether a particular file will open."
+        },
+        {
+          "title": "Large files need more memory",
+          "body": "A long recording can be too much for a device to handle. If that happens, use a shorter copy made in your usual editor."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Listen for the ending",
+      "body": "For a transition, try a recording of a door closing. The original creak ends in a thud; in reverse, the thud comes first and the creak follows backward. If the recording ends with silence, expect that pause before the first sound, and leave room for it in your edit."
+    },
+    {
+      "id": "privacy-note",
+      "title": "What the site counts",
+      "body": "Read the [privacy notice](/privacy/) to see what is counted when you use the tool."
+    },
+    {
+      "id": "closing",
+      "title": "Try it on a recording",
+      "body": "[Reverse audio now](/#tool)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Reverse Audio",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Reverse Audio"
+        }
+      }
+    ]
+  }
+}

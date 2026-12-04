@@ -1,0 +1,563 @@
+{
+  "title": "Reverse Audio",
+  "description": "Reverse an audio file in your browser, listen to it backwards, and download it as a WAV file for free. Your audio isn’t uploaded.",
+  "brandName": "Reverse Audio",
+  "domain": "reverse-audio.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Reverse Audio Online for Free",
+    "description": "Reverse audio for free without uploading your file. Listen to the original and the reversed version, then take the result with you.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Reverse Audio",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "347e93ba344e84dbc11ea62fcdb6cc81e300cd2c426c61101fe1093c225197d4",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:a17d5f844c8afb923fe78f1eb3784c9717b80f9666b0b479ac60d7df40409c83",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Reverse Audio",
+    "description": "See how the tool handles an existing recording and where it fits in an audio edit.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ec2c30d0b6496916b7fceffb2b9002d1d17360709f3e79b5523288fa21c2a0d4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:71427817f36c196c220a2b8e525e11ba613b2f82b123ba253ffd926ad7bcfd90",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Reverse Audio Privacy",
+    "description": "Find out what stays in your browser, what usage is counted, and how to ask about your data.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5538ec1a837737f24fdda1a5bd9d67fcfada3e68e1cfe0359ddb6774fae3f363",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ae9969e8903c47fbc7f2b171f88c950dcf0f8201edf7960a1d35fa8657c289fe",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Reverse Audio",
+    "description": "Send a message about a recording that did not reverse as expected, a feature request or a privacy question.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact Reverse Audio",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "69319de0b43ab982b1bf81a35fffbefd289b8118cdfed1b244f49f82d39cfbf7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:7db47425a4190cb40bf8162aa9ae5ad0744b9a5cf02b526333ae9e58d9fa82a7",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-04"
+  }
+],
+  "nav": [
+  {
+    "label": "Reverse Audio",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#bde7d7",
+  "surface": "#f6fcf9",
+  "text": "#102d29",
+  "accent": "#005c4f",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.42,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#bde7d7",
+    "surface": "#f6fcf9",
+    "text": "#102d29",
+    "accent": "#005c4f",
+    "secondary": "#435e57",
+    "gradient": {
+      "angle": 195,
+      "from": "#a6d6c7",
+      "to": "#84bdae"
+    },
+    "font": "'Albert Sans', Arial, sans-serif",
+    "headingFont": "'Albert Sans', Arial, sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your ending plays first",
+    "lede": "Reverse audio for free without uploading your recording."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "variant": "双轨回读工作面",
+        "source": "tool",
+        "capability": "reverse-file"
+      },
+      {
+        "type": "steps",
+        "source": "steps"
+      },
+      {
+        "type": "prose",
+        "source": "output-and-limits"
+      },
+      {
+        "type": "prose",
+        "source": "example"
+      },
+      {
+        "type": "prose",
+        "source": "privacy-note"
+      },
+      {
+        "type": "actions",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "operation"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "audio"
+        },
+        {
+          "type": "prose",
+          "source": "counts"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "prose",
+          "source": "messages"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "working form data-shipsite-contact"
+        },
+        {
+          "type": "prose",
+          "source": "tool-feedback"
+        },
+        {
+          "type": "prose",
+          "source": "suggestions"
+        },
+        {
+          "type": "prose",
+          "source": "privacy"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "双轨回读工作面",
+          "source": "tool",
+          "capability": "reverse-file"
+        },
+        {
+          "type": "steps",
+          "source": "steps"
+        },
+        {
+          "type": "prose",
+          "source": "output-and-limits"
+        },
+        {
+          "type": "prose",
+          "source": "example"
+        },
+        {
+          "type": "prose",
+          "source": "privacy-note"
+        },
+        {
+          "type": "actions",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "reverse-file",
+    "title": "Reverse Audio",
+    "jtbd": "Reverse every channel of a selected audio file in time in the browser without swapping channels, play both the original and the reversed audio, and download the exact reversed WAV used for playback.",
+    "inputs": [
+      {
+        "id": "source",
+        "kind": "file",
+        "label": "Your audio file",
+        "required": true,
+        "typical": {
+          "kind": "speech",
+          "profile": "A three-minute recorded take, 15.9 MB WAV or a shorter MP3 edit."
+        }
+      }
+    ],
+    "output": {
+      "label": "Reversed WAV",
+      "description": "Filename, duration and seekable waveform with exclusive original/reversed transports; export the very same PCM16 WAV Blob used by reversed playback."
+    },
+    "acceptance": [
+      {
+        "id": "preview-and-take-away",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Play original audio"
+          },
+          {
+            "do": "expect-audio"
+          },
+          {
+            "do": "click",
+            "target": "Play reversed audio"
+          },
+          {
+            "do": "expect-audio"
+          },
+          {
+            "do": "click",
+            "target": "Pause reversed audio"
+          },
+          {
+            "do": "download",
+            "target": "Download reversed WAV",
+            "minBytes": 10000,
+            "type": "wav",
+            "minSeconds": 3.9
+          }
+        ],
+        "files": {
+          "source": {
+            "name": "shipsite-test-music.wav",
+            "mimeType": "audio/wav",
+            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Your recording and the reversed file stay in your browser."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Reverse every channel of a selected audio file in time in the browser without swapping channels, play both the original and the reversed audio, and download the exact reversed WAV used for playback."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "7351865d62a664de672f5e1c0ebb31b3f32f57b9a99beae6a70c887778764492",
+  "assetPlan": [
+  {
+    "path": "/images/field-take.png",
+    "subject": "Field recording outdoors",
+    "purpose": "",
+    "alt": "Field recording outdoors",
+    "source": "https://images.pexels.com/photos/11713445/pexels-photo-11713445.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/electronic-device-on-a-backpack-11713445/",
+    "license": "pexels-license",
+    "attribution": "Vladislav Šmigelski via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/door-hinge.png",
+    "subject": "Door hinge",
+    "purpose": "",
+    "alt": "Wooden door hinge",
+    "source": "https://images.pexels.com/photos/11891393/pexels-photo-11891393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photograph-of-rusty-door-hinges-11891393/",
+    "license": "pexels-license",
+    "attribution": "Marco Damm via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "example",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/listening-edit.png",
+    "subject": "Listening to a recording",
+    "purpose": "",
+    "alt": "Editor listening with headphones",
+    "source": "https://images.pexels.com/photos/8100062/pexels-photo-8100062.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-shot-of-woman-wearing-eyeglasses-8100062/",
+    "license": "pexels-license",
+    "attribution": "Ron Lach via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "steps",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/clip-preparation.png",
+    "subject": "Preparing a shorter clip",
+    "purpose": "",
+    "alt": "Sound editing workstation",
+    "source": "https://images.pexels.com/photos/8133320/pexels-photo-8133320.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/an-audio-engineer-in-a-recording-studio-8133320/",
+    "license": "pexels-license",
+    "attribution": "Anna Pou via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "output-and-limits",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  }
+],
+  "recipeCss": ":root{--background:#BDE7D7;--surface:#F6FCF9;--text:#102D29;--accent:#005C4F;--secondary:#435E57;--space-group:32px}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:18px/1.55 'Albert Sans',Arial,sans-serif}.wrap{max-width:1200px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}h1,h2,h3,.lead{text-wrap:balance;line-height:1.05}h1{font-size:clamp(48px,7vw,88px);letter-spacing:-.045em}p,li,figcaption{text-wrap:pretty;max-width:72ch}button,.primary{min-height:52px;padding:8px 24px;border-radius:6px;background:var(--accent);color:white;font:inherit}button:hover,.primary:hover{background:#00493e}button:active,.primary:active{background:#003b32}:focus-visible{outline:3px solid #102D29;outline-offset:4px}button:disabled,[aria-disabled=true]{background:#afc4bd;color:#3e554e}a{color:inherit;text-underline-offset:4px}.time{font-variant-numeric:tabular-nums}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "reverse-file"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"],
+  "ogImage": "/images/field-take.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "Reverse Audio",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact Reverse Audio",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site run by its owner."
+}

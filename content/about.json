@@ -1,0 +1,48 @@
+{
+  "title": "About Reverse Audio",
+  "description": "See how the tool handles an existing recording and where it fits in an audio edit.",
+  "h1": "About Reverse Audio",
+  "heroText": "This tool is for anyone who has a recording and wants to try a backward sound in an edit without opening a full editing project.",
+  "ctas": [
+    {
+      "label": "Reverse a recording",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "method",
+      "title": "How reversal works",
+      "body": "Your browser reads the recording, reverses the order of its audio samples within each channel, and makes a playable copy. If the browser cannot decode the file, it cannot make the copy."
+    },
+    {
+      "id": "scope",
+      "title": "Where editing starts",
+      "body": "This tool does not record from a microphone or reverse just part of a recording; prepare the clip you want to use in your usual editor. Use material you have permission to process."
+    },
+    {
+      "id": "operation",
+      "title": "Who runs it",
+      "body": "Reverse Audio is an independent site run by its owner. Use the [contact form](/contact/) to reach the owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "About Reverse Audio",
+        "url": "https://site.example/about/",
+        "author": {
+          "@type": "Organization",
+          "name": "Reverse Audio"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Reverse Audio"
+        }
+      }
+    ]
+  }
+}

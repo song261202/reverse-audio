@@ -1,0 +1,16 @@
+{
+  "name": "Reverse Audio",
+  "short_name": "Reverse Audio",
+  "description": "Reverse an audio file in your browser, listen to it backwards, and download it as a WAV file for free. Your audio isn’t uploaded.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#bde7d7",
+  "theme_color": "#bde7d7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Contact Reverse Audio",
+  "description": "Send a message about a recording that did not reverse as expected, a feature request or a privacy question.",
+  "h1": "Contact Reverse Audio",
+  "heroText": "Use the form on this page to send a message to the owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "tool-feedback",
+      "title": "Playback or download issues",
+      "body": "Tell us your device and browser, the file extension, what you expected to hear, and what happened instead. We cannot recover recordings lost from your device, so describe the issue without sending the file."
+    },
+    {
+      "id": "suggestions",
+      "title": "Feature suggestions",
+      "body": "Tell us what you were trying to do with the reversed clip and where you got stuck."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy requests",
+      "body": "Tell us what information your request concerns and what you want us to do with it. The [privacy notice](/privacy/) explains what the site receives."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Reverse Audio",
+    "url": "https://site.example/contact/"
+  }
+}
