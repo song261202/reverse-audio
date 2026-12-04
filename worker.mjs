@@ -1,3 +1,4 @@
+import {messages} from "./backend/messages.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -111,9 +112,12 @@ export function cacheControlFor(pathname, status) {
 }
 
 export default {
+  async scheduled(_event, env) { await env.DB.batch([env.DB.prepare("DELETE FROM contact_rate_windows WHERE expires_at <= unixepoch()"),env.DB.prepare("DELETE FROM event_rate_windows WHERE expires_at <= unixepoch()")]); },
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const endpoint=new URL(request.url).pathname;
+    if(endpoint === "/api/_site/contact" || endpoint === "/api/_site/events") return messages(request,env,endpoint.endsWith("/contact"));
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -128,6 +132,7 @@ export default {
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
+    if(preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
     if (!preview) headers.set("X-Frame-Options", "DENY");

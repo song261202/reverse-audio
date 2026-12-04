@@ -1,0 +1,3 @@
+import type {PageSection} from '../../lib/content';
+export function Prose({text}:{text?:string}){if(!text)return null;return <p>{text.split(/(\[[^\]]+\]\([^)]+\))/g).map((part,i)=>{const m=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);return m?<a key={i} href={m[2]==='/#tool'?'#tool':m[2]}>{m[1]}</a>:part})}</p>}
+export function Copy({s}:{s:PageSection}){return <><h2>{s.title}</h2><Prose text={s.body}/>{s.steps&&<ol>{s.steps.map(x=><li key={x.title}><h3>{x.title}</h3><Prose text={x.body}/></li>)}</ol>}{s.items?.map(x=><div className="point" key={x.title}><h3>{x.title}</h3><Prose text={x.body}/></div>)}</>}

@@ -17,7 +17,8 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  dropHint: "Drop a recording here to make a reversed WAV.", fieldAlt: "Field recording outdoors", clipAlt: "Preparing an audio clip for editing", doorAlt: "A door hinge in close-up", optionalEmail: "Email for a reply (optional)", menu: "Menu",
+  pick: "Choose audio file", change: "Change file", drop: "Drop your audio file here", hint: "MP3, WAV and other browser-readable audio", need: "Choose a file to reverse", start: "Reverse audio", reading: "Reading file", decoding: "Decoding audio", reversing: "Reversing frames", encoding: "Encoding WAV", cancel: "Cancel", cancelled: "Cancelled. You can start again or choose another file.", fail: "This recording could not be processed. Try a shorter file or export it as PCM WAV and choose it again.", invalid: "Choose one audio file at a time.", result: "Reversed WAV", playOriginal: "Play original audio", playReversed: "Play reversed audio", pauseOriginal: "Pause original audio", pauseReversed: "Pause reversed audio", seek: "Playback position", download: "Download reversed WAV", listenFail: "Playback could not start. Try again or download the WAV to listen.", saveHelp: "If the save was interrupted, choose Download reversed WAV again.", skip: "Skip to content", navLabel: "Site navigation", built: "Built with ShipSite", contactEmail: "Your email", contactMessage: "Message", send: "Send message", sending: "Sending…", sent: "Message received. Thank you.", contactFail: "Your message was not sent. Please try again.", questions: "Questions about reversing audio", privacyHint: "Your recording stays on this device.", localReady: "Ready to reverse", another: "Reverse another file", timeSep: " / ",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 

@@ -61,3 +61,19 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-9acb9a8b-47d-reverse-audio.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "reverse-audio-preview"
+database_id = "01bc188b-ac2c-458d-bab8-d2780e79f2dc"
+
+[env.preview.triggers]
+crons = ["*/10 * * * *"]
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "reverse-audio-production"
+database_id = "bed7b399-aaa6-4c21-a47f-d837a486a309"
+
+[env.production.triggers]
+crons = ["*/10 * * * *"]
